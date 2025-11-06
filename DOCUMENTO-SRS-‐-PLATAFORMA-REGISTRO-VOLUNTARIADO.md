@@ -1,8 +1,4 @@
-Resumen del Proyecto
 
-El sistema “Plataforma de Registro de Voluntariado” permitirá a una ONG automatizar los procesos de registro de voluntarios, asignación de actividades y generación de certificados.
-El sistema sustituye el uso de formularios físicos y hojas de cálculo, optimizando el control de la información y la trazabilidad de la participación de los voluntarios.
-El desarrollo se realiza en Python (Django) y su primera versión se ejecutará en entorno local.
 
 Resumen del Proyecto
 
