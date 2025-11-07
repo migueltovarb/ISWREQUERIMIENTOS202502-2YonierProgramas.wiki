@@ -1,14 +1,26 @@
 ESPECIFICACIÓN DE REQUERIMIENTOS DE SOFTWARE (SRS)
+
 Plataforma de Registro de Voluntariado
 
 Proyecto: Plataforma de Registro de Voluntariado
-Materia: Ingeniería de Software
+
+Materia: Ingeniería de requisitos
+
 Framework: Django (Python)
+
 Entorno de desarrollo: Visual Studio Code
+
 Base de datos: SQLite
+
 Versión: 1.0
+
+
 Autor: Yonier Burbano
+
 Fecha: 7 Noviembre de 2025
+
+
+
 
 Tabla de Contenido
 
