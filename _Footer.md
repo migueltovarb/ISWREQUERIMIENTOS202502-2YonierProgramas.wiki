@@ -12,7 +12,7 @@ El sistema reemplaza procesos manuales como registros en papel, listas de asiste
 
 ---
 
-## 📂 Contenido de la Wiki
+##  Contenido de la Wiki
 
 ### **1. SRS – Especificación de Requerimientos de Software**
 - [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/1.-Introducción)
@@ -21,35 +21,7 @@ El sistema reemplaza procesos manuales como registros en papel, listas de asiste
 - [4. Requerimientos del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/4.-Requerimientos-del-Sistema)
 - [5. Requerimientos No Funcionales (RNF)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/5.-Requerimientos-No-Funcionales)
 
----
 
-### **2. Objetivos y Restricciones del Proyecto**
-- [Objetivos de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Objetivos-de-Negocio)
-- [Restricciones de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Restricciones-de-Negocio)
-- [Restricciones de Tecnología](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Restricciones-de-Tecnología)
-- [ASR – Requerimientos Arquitectónicos Significativos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/ASR-Requerimientos-Arquitectónicos)
-- [Escenarios de Calidad](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Escenarios-de-Calidad)
-
----
-
-### **3. Diagramas**
-- [Diagrama de Contexto](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Diagrama-de-Contexto)
-- [Diagrama de Clases](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Diagrama-de-Clases)
-- [Arquitectura del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Arquitectura-del-Sistema)
-
----
-
-### **4. Historias de Usuario**
-- [Historias de Usuario por Requerimiento](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Historias-de-Usuario)
-- [Criterios de Aceptación y Evaluación INVEST](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Criterios-de-Aceptación-INVEST)
-- [Wireframes e Interfaces](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Wireframes-y-Interfaces)
-
----
-
-### **5. Modelo del Sistema y Planificación**
-- [Modelos Django](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Modelos-Django)
-- [Base de Datos (ER)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Base-de-datos-ER)
-- [Planificación y Tareas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Planificación-y-Tareas)
 
 ---
 
