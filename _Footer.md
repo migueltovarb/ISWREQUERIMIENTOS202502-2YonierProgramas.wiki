@@ -1,79 +1,85 @@
-ESPECIFICACIÓN DE REQUERIMIENTOS DE SOFTWARE (SRS)
+# 🟦 Plataforma de Registro de Voluntariado
+### *Documentación Oficial — Proyecto Django*
 
-Plataforma de Registro de Voluntariado
+Bienvenido a la Wiki del proyecto **Plataforma de Registro de Voluntariado**, desarrollado como parte del curso de Ingeniería de Software.  
+Aquí encontrarás toda la documentación formal del sistema, desde el levantamiento de requerimientos hasta los modelos, diagramas, historias de usuario y escenarios de calidad.
 
-Proyecto: Plataforma de Registro de Voluntariado
+---
 
-Materia: Ingeniería de requisitos
+## 📝 Descripción del proyecto
+La plataforma permite gestionar voluntarios, actividades y certificados dentro de una ONG.  
+El sistema reemplaza procesos manuales como registros en papel, listas de asistencia y creación de certificados.
 
-Framework: Django (Python)
+---
 
-Entorno de desarrollo: Visual Studio Code
+## 📂 Contenido de la Wiki
 
-Base de datos: SQLite
+### **1. SRS – Especificación de Requerimientos de Software**
+- [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/1.-Introducción)
+- [2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/2.-Descripción-General)
+- [3. Requerimientos de Interfaces Externas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/3.-Requerimientos-de-Interfaces-Externas)
+- [4. Requerimientos del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/4.-Requerimientos-del-Sistema)
+- [5. Requerimientos No Funcionales (RNF)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/5.-Requerimientos-No-Funcionales)
 
-Versión: 1.0
+---
 
+### **2. Objetivos y Restricciones del Proyecto**
+- [Objetivos de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Objetivos-de-Negocio)
+- [Restricciones de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Restricciones-de-Negocio)
+- [Restricciones de Tecnología](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Restricciones-de-Tecnología)
+- [ASR – Requerimientos Arquitectónicos Significativos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/ASR-Requerimientos-Arquitectónicos)
+- [Escenarios de Calidad](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Escenarios-de-Calidad)
 
-Autor: Yonier Burbano
+---
 
-Fecha: 7 Noviembre de 2025
+### **3. Diagramas**
+- [Diagrama de Contexto](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Diagrama-de-Contexto)
+- [Diagrama de Clases](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Diagrama-de-Clases)
+- [Arquitectura del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Arquitectura-del-Sistema)
 
+---
 
+### **4. Historias de Usuario**
+- [Historias de Usuario por Requerimiento](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Historias-de-Usuario)
+- [Criterios de Aceptación y Evaluación INVEST](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Criterios-de-Aceptación-INVEST)
+- [Wireframes e Interfaces](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Wireframes-y-Interfaces)
 
+---
 
-Tabla de Contenido
+### **5. Modelo del Sistema y Planificación**
+- [Modelos Django](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Modelos-Django)
+- [Base de Datos (ER)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Base-de-datos-ER)
+- [Planificación y Tareas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2YonierProgramas/wiki/Planificación-y-Tareas)
 
-1. Introducción
+---
 
-1.1 Propósito
+## 🚀 Tecnologías del Proyecto
+- Python 3.x  
+- Django  
+- SQLite  
+- Bootstrap  
+- Visual Studio Code  
 
-1.2 Convenciones del documento
+---
 
-1.3 Audiencia prevista y sugerencias de lectura
+## 👥 Roles Involucrados
+- Administrador  
+- Coordinador  
+- Voluntario  
 
-1.4 Alcance del producto
+---
 
-1.5 Referencias
+## 📌 Cómo navegar esta Wiki
+1. Comienza por **SRS → Introducción**  
+2. Revisa la **Descripción General**  
+3. Consulta las **Interfaces Externas**  
+4. Profundiza en los **Requerimientos Funcionales y No Funcionales**  
+5. Explora los **Diagramas**  
+6. Revisa las **Historias de Usuario**  
+7. Cierra con **Modelos y Planificación**
 
-2. Descripción general
+---
 
-2.1 Diagrama de contexto
-
-2.2 Diagrama de clases
-
-2.3 Clases y características de los usuarios
-
-2.4 Entorno de operación
-
-2.5 Restricciones de diseño e implementación
-
-2.6 Documentación del usuario
-
-2.7 Suposiciones y dependencias
-
-3. Requisitos de interfaces externas
-
-3.1 Interfaces de usuario
-
-3.2 Interfaces de hardware
-
-3.3 Interfaces de software
-
-3.4 Interfaces de comunicación
-
-
-4. Requerimientos del sistema
-
-4.1 Requerimientos funcionales
-
-4.2 Requerimientos no funcionales
-
-
-5. Apéndices
-
-5.1 Diagramas adicionales
-
-5.2 Glosario de términos
-
-5.3 Referencias adicionales
+## 💬 Contacto del Desarrollador
+**Yonier Burbano**  
+Estudiante de Ingeniería de Software
