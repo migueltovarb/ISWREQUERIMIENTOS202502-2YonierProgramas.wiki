@@ -1,6 +1,8 @@
 # 🟦 Plataforma de Registro de Voluntariado
 ### *Documentación Oficial — Proyecto Django*
 
+VIDEO EXPLICATIVO: https://youtu.be/DDpkHLfZASU
+
 Bienvenido a la Wiki del proyecto **Plataforma de Registro de Voluntariado**, desarrollado como parte del curso de Ingeniería de Software.  
 Aquí encontrarás toda la documentación formal del sistema, desde el levantamiento de requerimientos hasta los modelos, diagramas, historias de usuario y escenarios de calidad.
 
